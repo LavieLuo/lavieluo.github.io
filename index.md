@@ -5,7 +5,7 @@
 ---
 ## <i class="fas fa-user-graduate"></i> About Me
 
-I am currently a distinguished associate research fellow at the [Department of Statistics](https://fas.bnu.edu.cn/jyjg/xsgk/tjx1/xsjstj/index.htm), [Beijing Normal University at Zhuhai](https://english.bnuzh.edu.cn/). Before joining BNU, I did postdoctoral research and finished my Ph.D. degree in Applied Math at [SYSU](http://www.sysu.edu.cn/en/index.htm). Previously, I received my B.S. degree in Statistics from [CUMT](http://global.cumt.edu.cn/). 
+I am currently a distinguished associate research fellow at the [School of Data Science and Engineering](https://sdse.bnu.edu.cn/), [Beijing Normal University at Zhuhai](https://english.bnuzh.edu.cn/). Before joining BNU, I did postdoctoral research and finished my Ph.D. degree in Applied Math at [SYSU](http://www.sysu.edu.cn/en/index.htm). Previously, I received my B.S. degree in Statistics from [CUMT](http://global.cumt.edu.cn/). 
 
 ---
 ## <i class="fas fa-flask"></i> Research Interests
@@ -88,8 +88,8 @@ My research focuses on statistical machine learning, including statistical learn
   <div id="all-publications" class="tab-content" markdown="1">
     
   \*: *Corresponding Author.* <br>
-  **[KDD'26]** H. Chen, Y. Zhai, M. Pan, **Y. Luo\***. BiCD: Learning Conditional Dependence for Continuous Dataset Shift in Regression. *ACM KDD*, 2026. [[ACM]](https://dl.acm.org/doi/abs/10.1145/3770854.3780210) [[Poster]](https://www.youweiluo.top/Papers/BiCD_KDD2026_Poster.pdf) <br>
-  **[ICML'25]** M. Pan, G. Lin, **Y. Luo\***, B. Zhu, Z. Dai, L. Sun, C. Yuan\*. Preference Optimization for Combinatorial Optimization Problems. *ICML*, 2025. [[arXiv]](https://arxiv.org/abs/2505.08735) <br>
+  **[KDD'26]** H. Chen, Y. Zhai, M. Pan, **Y. Luo\***. BiCD: Learning Conditional Dependence for Continuous Dataset Shift in Regression. *ACM KDD*, 2026. [[ACM]](https://dl.acm.org/doi/abs/10.1145/3770854.3780210) [[Poster]](https://www.youweiluo.top/Papers/BiCD_KDD2026_Poster.pdf) [[Code]](https://github.com/ulkaxchen/Code-for-BiCD) <br>
+  **[ICML'25]** M. Pan, G. Lin, **Y. Luo\***, B. Zhu, Z. Dai, L. Sun, C. Yuan\*. Preference Optimization for Combinatorial Optimization Problems. *ICML*, 2025. [[arXiv]](https://arxiv.org/abs/2505.08735) [[Code]](https://github.com/MingjunPan/PO4COPs) <br>
   **[ICASSP'25a]** **Y. Luo**, Z. Li, C. Ren\*. MPOT: Manifold Preserving Optimal Transport for Visual Recognition Under Severe Distribution Shift. *ICASSP (Oral)*, 2025. [[IEEE]](https://ieeexplore.ieee.org/document/10890240/) <br>
   **[ICASSP'25b]** **Y. Luo**, Y. Zhai, C. Ren\*. Invariant Model Learning on Local-Aware Wasserstein Geodesic for Domain Adaptation. *ICASSP*, 2025. [[IEEE]](https://ieeexplore.ieee.org/document/10888490) <br>
   **[TIP'25]** C. Guo, C. Ren\*, Y. Luo, X. Xu, H. Yan. Partial Domain Adaptation via Importance Sampling-based Shift Correction. *IEEE TIP*, 2025. <br>
@@ -116,17 +116,20 @@ My research focuses on statistical machine learning, including statistical learn
 ## <i class="fas fa-users"></i> Academic Service
 #### Reviewer or PC Member:
 + IEEE Transactions on Pattern Analysis and Machine Intelligence (IEEE TPAMI)
++ IEEE Transactions on Image Processing (IEEE TIP)
 + IEEE Transactions on Neural Networks and Learning Systems (IEEE TNNLS)
++ IEEE Transactions on Circuits and Systems for Video Technology (IEEE TCSVT)
++ IEEE Internet of Things Journal (IoT-J)
 + Machine Learning (MLJ)
 + International Conference on Machine Learning (ICML): 2022 (Outstanding Top 10%), 2023, 2024, 2025, 2026
-+ Advances in Neural Information Processing Systems (NeurIPS): 2022, 2023, 2024, 2025
-+ International Conference on Learning Representations (ICLR): 2024, 2025, 2026
++ Advances in Neural Information Processing Systems (NeurIPS): 2022, 2023, 2024, 2025, 2026
++ International Conference on Learning Representations (ICLR): 2024, 2025, 2026, 2027
++ ACM SIGKDD Conference on Knowledge Discovery and Data Mining (SIGKDD): 2025 (Excellent Top 20%), 2026 (Best Reviewers)
 + IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR): 2023, 2024, 2025, 2026
 + International Conference on Computer Vision (ICCV): 2025
 + European Conference on Computer Vision (ECCV): 2024
-+ International Conference on Artificial Intelligence and Statistics (AISTATS): 2025, 2026
-+ AAAI Conference on Artificial Intelligence (AAAI): 2025, 2026
-+ ACM SIGKDD Conference on Knowledge Discovery and Data Mining (SIGKDD): 2025 (Excellent Top 20%), 2026
++ International Conference on Artificial Intelligence and Statistics (AISTATS): 2025, 2026, 2027
++ AAAI Conference on Artificial Intelligence (AAAI): 2025, 2026, 2027
 + ACM Multimedia (ACM MM): 2025, 2026
 + European Conference on Machine Learning (ECML): 2025
 + IEEE/CVF Winter Conference on Applications (WACV): 2026
