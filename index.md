@@ -5,7 +5,7 @@
 ---
 ## <i class="fas fa-user-graduate"></i> About Me
 
-I am currently a distinguished associate research fellow at the [School of Data Science and Engineering](https://sdse.bnu.edu.cn/), [Beijing Normal University at Zhuhai](https://english.bnuzh.edu.cn/). Before joining BNU, I did postdoctoral research and finished my Ph.D. degree in Applied Math at [SYSU](http://www.sysu.edu.cn/en/index.htm). Previously, I received my B.S. degree in Statistics from [CUMT](http://global.cumt.edu.cn/). 
+I am currently a distinguished associate research fellow at the [School of Data Science and Engineering](https://sdse.bnu.edu.cn/), [Beijing Normal University](https://english.bnuzh.edu.cn/). Before joining BNU, I did postdoctoral research and finished my Ph.D. degree in Applied Math at [SYSU](http://www.sysu.edu.cn/en/index.htm). Previously, I received my B.S. degree in Statistics from [CUMT](http://global.cumt.edu.cn/). 
 
 ---
 ## <i class="fas fa-flask"></i> Research Interests
