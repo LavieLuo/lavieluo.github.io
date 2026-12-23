@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="480" viewBox="0 0 720 480" role="img" aria-labelledby="title desc">
+<title id="title">Prior reweighting under generalized label shift</title>
+<desc id="desc">Source and target class proportions differ. After reweighting, the source bars match the target proportions. Conceptual illustration.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fcfeff"/><stop offset="1" stop-color="#edf4fa"/></linearGradient><linearGradient id="surf" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#c7dbf4"/><stop offset="1" stop-color="#c7ece8"/></linearGradient></defs>
+<rect width="720" height="480" fill="url(#bg)"/>
+<g font-family="Arial, Helvetica, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="199" y="60" fill="#163e65" text-anchor="middle" font-size="31" font-weight="600">Label priors</text>
+<text x="559" y="60" fill="#163e65" text-anchor="middle" font-size="31" font-weight="600">Reweighting</text>
+<path d="M31 356L195 356" stroke="#7894ae" stroke-width="3" fill="none"/>
+<rect x="52" y="146" width="52" height="210" rx="5" fill="#2368ac" stroke="none" stroke-width="1.8"/>
+<rect x="121" y="288" width="52" height="68" rx="5" fill="#12968e" stroke="none" stroke-width="1.8"/>
+<path d="M216 356L380 356" stroke="#7894ae" stroke-width="3" fill="none"/>
+<rect x="237" y="272" width="52" height="84" rx="5" fill="#2368ac" stroke="none" stroke-width="1.8"/>
+<rect x="306" y="162" width="52" height="194" rx="5" fill="#12968e" stroke="none" stroke-width="1.8"/>
+<text x="113" y="403" fill="#163e65" text-anchor="middle" font-size="28" font-weight="500">Source</text>
+<text x="298" y="403" fill="#163e65" text-anchor="middle" font-size="28" font-weight="500">Target</text>
+<path d="M388 245L451 245" stroke="#7894ae" stroke-width="5" fill="none"/>
+<path d="M436 233l16 12 -16 12" stroke="#7894ae" stroke-width="5" fill="none"/>
+<rect x="473" y="105" width="203" height="263" rx="16" fill="#fff" stroke="#c1d6e7" stroke-width="1.8"/>
+<path d="M492 356L656 356" stroke="#7894ae" stroke-width="3" fill="none"/>
+<rect x="513" y="272" width="52" height="84" rx="5" fill="#2368ac" stroke="none" stroke-width="1.8"/>
+<rect x="582" y="162" width="52" height="194" rx="5" fill="#12968e" stroke="none" stroke-width="1.8"/>
+<rect x="513" y="146" width="52" height="210" rx="5" fill="none" stroke="#2368ac" stroke-width="3" stroke-dasharray="7 8"/>
+<path d="M582 288L634 288" stroke="#fff" stroke-width="4" fill="none" stroke-dasharray="6 6"/>
+<text x="574" y="404" fill="#163e65" text-anchor="middle" font-size="28" font-weight="500">Corrected</text>
+</g></svg>

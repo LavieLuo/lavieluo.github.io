@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="480" viewBox="0 0 720 480" role="img" aria-labelledby="title desc">
+<title id="title">A reusable conditional discrepancy module</title>
+<desc id="desc">Features from two domains enter the same conditional Bures module for domain adaptation and few-shot learning. Conceptual illustration.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fcfeff"/><stop offset="1" stop-color="#edf4fa"/></linearGradient><linearGradient id="surf" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#c7dbf4"/><stop offset="1" stop-color="#c7ece8"/></linearGradient></defs>
+<rect width="720" height="480" fill="url(#bg)"/>
+<g font-family="Arial, Helvetica, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="360" y="60" fill="#163e65" text-anchor="middle" font-size="32" font-weight="600">Conditional Bures module</text>
+<path d="M63 121L133 133" stroke="#aac4db" stroke-width="3" fill="none"/>
+<path d="M63 121L133 197" stroke="#aac4db" stroke-width="3" fill="none"/>
+<path d="M63 165L133 133" stroke="#aac4db" stroke-width="3" fill="none"/>
+<path d="M63 165L133 197" stroke="#aac4db" stroke-width="3" fill="none"/>
+<path d="M63 209L133 133" stroke="#aac4db" stroke-width="3" fill="none"/>
+<path d="M63 209L133 197" stroke="#aac4db" stroke-width="3" fill="none"/>
+<circle cx="63" cy="121" r="12" fill="#2368ac" stroke="#fff" stroke-width="3"/>
+<circle cx="63" cy="165" r="12" fill="#2368ac" stroke="#fff" stroke-width="3"/>
+<circle cx="63" cy="209" r="12" fill="#2368ac" stroke="#fff" stroke-width="3"/>
+<circle cx="133" cy="133" r="13" fill="#2368ac" stroke="#fff" stroke-width="3"/>
+<circle cx="133" cy="197" r="13" fill="#2368ac" stroke="#fff" stroke-width="3"/>
+<path d="M63 283L133 295" stroke="#aac4db" stroke-width="3" fill="none"/>
+<path d="M63 283L133 359" stroke="#aac4db" stroke-width="3" fill="none"/>
+<path d="M63 327L133 295" stroke="#aac4db" stroke-width="3" fill="none"/>
+<path d="M63 327L133 359" stroke="#aac4db" stroke-width="3" fill="none"/>
+<path d="M63 371L133 295" stroke="#aac4db" stroke-width="3" fill="none"/>
+<path d="M63 371L133 359" stroke="#aac4db" stroke-width="3" fill="none"/>
+<circle cx="63" cy="283" r="12" fill="#12968e" stroke="#fff" stroke-width="3"/>
+<circle cx="63" cy="327" r="12" fill="#12968e" stroke="#fff" stroke-width="3"/>
+<circle cx="63" cy="371" r="12" fill="#12968e" stroke="#fff" stroke-width="3"/>
+<circle cx="133" cy="295" r="13" fill="#12968e" stroke="#fff" stroke-width="3"/>
+<circle cx="133" cy="359" r="13" fill="#12968e" stroke="#fff" stroke-width="3"/>
+<path d="M153 165 Q192 165 220 216 M153 327 Q192 327 220 276" stroke="#7894ae" stroke-width="4" fill="none"/>
+<rect x="220" y="143" width="234" height="201" rx="16" fill="#fff" stroke="#c1d6e7" stroke-width="3"/>
+<ellipse cx="315" cy="218" rx="59" ry="26" transform="rotate(-27 315 218)" fill="#2368ac" fill-opacity="0.14" stroke="#2368ac" stroke-width="4" stroke-dasharray="none"/>
+<ellipse cx="354" cy="225" rx="54" ry="28" transform="rotate(25 354 225)" fill="#12968e" fill-opacity="0.14" stroke="#12968e" stroke-width="4" stroke-dasharray="9 7"/>
+<text x="337" y="308" fill="#163e65" text-anchor="middle" font-size="31" font-weight="600">CKB</text>
+<path d="M454 245L518 245" stroke="#7894ae" stroke-width="5" fill="none"/>
+<path d="M503 233l16 12 -16 12" stroke="#7894ae" stroke-width="5" fill="none"/>
+<path d="M522 159L522 333" stroke="#7894ae" stroke-width="4" fill="none"/>
+<path d="M522 159L554 159" stroke="#7894ae" stroke-width="4" fill="none"/>
+<path d="M522 333L554 333" stroke="#7894ae" stroke-width="4" fill="none"/>
+<rect x="554" y="118" width="123" height="82" rx="10" fill="#e3effa" stroke="#c1d6e7" stroke-width="1.8"/>
+<rect x="554" y="292" width="123" height="82" rx="10" fill="#d9f2ef" stroke="#c1d6e7" stroke-width="1.8"/>
+<text x="615" y="169" fill="#2368ac" text-anchor="middle" font-size="32" font-weight="600">UDA</text>
+<text x="615" y="344" fill="#087772" text-anchor="middle" font-size="32" font-weight="600">FSL</text>
+<text x="360" y="438" fill="#163e65" text-anchor="middle" font-size="28" font-weight="500">Shared discrepancy loss</text>
+</g></svg>

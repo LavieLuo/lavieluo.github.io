@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="480" viewBox="0 0 720 480" role="img" aria-labelledby="title desc">
+<title id="title">Soft assignments to global class prototypes</title>
+<desc id="desc">Two class prototypes sit above a curved manifold. Dashed lines connect labeled and softly assigned samples to the prototypes. Conceptual illustration.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fcfeff"/><stop offset="1" stop-color="#edf4fa"/></linearGradient><linearGradient id="surf" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#c7dbf4"/><stop offset="1" stop-color="#c7ece8"/></linearGradient></defs>
+<rect width="720" height="480" fill="url(#bg)"/>
+<g font-family="Arial, Helvetica, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="360" y="57" fill="#163e65" text-anchor="middle" font-size="32" font-weight="600">Global prototypes</text>
+<path d="M42,255 C235,-29 451,522 678,196L678,266 C451,592 235,41 42,325Z" stroke="#c1d6e7" stroke-width="2" fill="url(#surf)" opacity="0.77"/>
+<path d="M42,255 C235,-29 451,522 678,196" stroke="#7fabc7" stroke-width="3" fill="none"/>
+<path d="M190 117L59 235" stroke="#2368ac" stroke-width="2.2" fill="none" stroke-dasharray="6 6"/>
+<path d="M190 117L94 207" stroke="#2368ac" stroke-width="2.2" fill="none" stroke-dasharray="6 6"/>
+<path d="M190 117L132 195" stroke="#2368ac" stroke-width="2.2" fill="none" stroke-dasharray="6 6"/>
+<path d="M190 117L168 205" stroke="#2368ac" stroke-width="2.2" fill="none" stroke-dasharray="6 6"/>
+<path d="M190 117L202 221" stroke="#2368ac" stroke-width="2.2" fill="none" stroke-dasharray="6 6"/>
+<path d="M190 117L245 248" stroke="#2368ac" stroke-width="2.2" fill="none" stroke-dasharray="6 6"/>
+<path d="M190 117L281 259" stroke="#2368ac" stroke-width="2.2" fill="none" stroke-dasharray="6 6"/>
+<path d="M530 205L281 259" stroke="#7894ae" stroke-width="2" fill="none" stroke-dasharray="4 8"/>
+<path d="M530 205L328 292" stroke="#12968e" stroke-width="2.2" fill="none" stroke-dasharray="6 6"/>
+<path d="M190 117L328 292" stroke="#7894ae" stroke-width="2" fill="none" stroke-dasharray="4 8"/>
+<path d="M530 205L377 309" stroke="#12968e" stroke-width="2.2" fill="none" stroke-dasharray="6 6"/>
+<path d="M530 205L430 325" stroke="#12968e" stroke-width="2.2" fill="none" stroke-dasharray="6 6"/>
+<path d="M530 205L477 327" stroke="#12968e" stroke-width="2.2" fill="none" stroke-dasharray="6 6"/>
+<path d="M530 205L523 322" stroke="#12968e" stroke-width="2.2" fill="none" stroke-dasharray="6 6"/>
+<path d="M530 205L563 313" stroke="#12968e" stroke-width="2.2" fill="none" stroke-dasharray="6 6"/>
+<path d="M530 205L605 283" stroke="#12968e" stroke-width="2.2" fill="none" stroke-dasharray="6 6"/>
+<path d="M530 205L655 225" stroke="#12968e" stroke-width="2.2" fill="none" stroke-dasharray="6 6"/>
+<path d="M190 92L196.5 108.1L213.8 109.3L200.5 120.4L204.7 137.2L190 128L175.3 137.2L179.5 120.4L166.2 109.3L183.5 108.1Z" stroke="#fff" stroke-width="2" fill="#2368ac"/>
+<path d="M530 180L536.5 196.1L553.8 197.3L540.5 208.4L544.7 225.2L530 216L515.3 225.2L519.5 208.4L506.2 197.3L523.5 196.1Z" stroke="#fff" stroke-width="2" fill="#12968e"/>
+<circle cx="59" cy="235" r="10" fill="#2368ac" stroke="#2368ac" stroke-width="4"/>
+<circle cx="94" cy="207" r="10" fill="#fff" stroke="#2368ac" stroke-width="4"/>
+<circle cx="132" cy="195" r="10" fill="#2368ac" stroke="#2368ac" stroke-width="4"/>
+<circle cx="168" cy="205" r="10" fill="#2368ac" stroke="#2368ac" stroke-width="4"/>
+<circle cx="202" cy="221" r="10" fill="#fff" stroke="#2368ac" stroke-width="4"/>
+<circle cx="245" cy="248" r="10" fill="#2368ac" stroke="#2368ac" stroke-width="4"/>
+<circle cx="281" cy="259" r="10" fill="#2368ac" stroke="#2368ac" stroke-width="4"/>
+<circle cx="328" cy="292" r="10" fill="#fff" stroke="#12968e" stroke-width="4"/>
+<circle cx="377" cy="309" r="10" fill="#12968e" stroke="#12968e" stroke-width="4"/>
+<circle cx="430" cy="325" r="10" fill="#12968e" stroke="#12968e" stroke-width="4"/>
+<circle cx="477" cy="327" r="10" fill="#fff" stroke="#12968e" stroke-width="4"/>
+<circle cx="523" cy="322" r="10" fill="#12968e" stroke="#12968e" stroke-width="4"/>
+<circle cx="563" cy="313" r="10" fill="#12968e" stroke="#12968e" stroke-width="4"/>
+<circle cx="605" cy="283" r="10" fill="#fff" stroke="#12968e" stroke-width="4"/>
+<circle cx="655" cy="225" r="10" fill="#12968e" stroke="#12968e" stroke-width="4"/>
+<circle cx="130" cy="438" r="10" fill="#2368ac" stroke="#2368ac" stroke-width="3"/>
+<text x="157" y="447" fill="#163e65" text-anchor="start" font-size="28" font-weight="500">Source</text>
+<circle cx="387" cy="438" r="10" fill="#fff" stroke="#12968e" stroke-width="4"/>
+<text x="416" y="447" fill="#163e65" text-anchor="start" font-size="28" font-weight="500">Soft target</text>
+</g></svg>

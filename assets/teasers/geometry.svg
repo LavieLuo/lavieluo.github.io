@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="480" viewBox="0 0 720 480" role="img" aria-labelledby="title desc">
+<title id="title">Geometric conditions on domain and class subspaces</title>
+<desc id="desc">Overlapping subspaces represent domain agreement. Orthogonal subspaces represent class discrimination. Conceptual illustration.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fcfeff"/><stop offset="1" stop-color="#edf4fa"/></linearGradient><linearGradient id="surf" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#c7dbf4"/><stop offset="1" stop-color="#c7ece8"/></linearGradient></defs>
+<rect width="720" height="480" fill="url(#bg)"/>
+<g font-family="Arial, Helvetica, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="181" y="61" fill="#163e65" text-anchor="middle" font-size="31" font-weight="600">Transferability</text>
+<text x="538" y="61" fill="#163e65" text-anchor="middle" font-size="31" font-weight="600">Discriminability</text>
+<path d="M359 83L359 395" stroke="#c1d6e7" stroke-width="2" fill="none"/>
+<path d="M42,246L187,150L326,226L185,323Z" stroke="#2368ac" stroke-width="3" fill="#2368ac" fill-opacity="0.12"/>
+<path d="M42,263L187,167L326,243L185,340Z" stroke="#12968e" stroke-width="4" fill="#12968e" stroke-dasharray="12 10" fill-opacity="0.08"/>
+<circle cx="136" cy="238" r="8" fill="#2368ac" stroke="#2368ac" stroke-width="3"/>
+<circle cx="158" cy="250" r="8" fill="#2368ac" stroke="#2368ac" stroke-width="3"/>
+<circle cx="119" cy="246" r="8" fill="#2368ac" stroke="#2368ac" stroke-width="3"/>
+<circle cx="146" cy="218" r="8" fill="#2368ac" stroke="#2368ac" stroke-width="3"/>
+<circle cx="122" cy="224" r="8" fill="#2368ac" stroke="#2368ac" stroke-width="3"/>
+<circle cx="173" cy="230" r="8" fill="#2368ac" stroke="#2368ac" stroke-width="3"/>
+<circle cx="131" cy="265" r="8" fill="#2368ac" stroke="#2368ac" stroke-width="3"/>
+<circle cx="224" cy="246" r="8" fill="#fff" stroke="#12968e" stroke-width="3"/>
+<circle cx="246" cy="258" r="8" fill="#fff" stroke="#12968e" stroke-width="3"/>
+<circle cx="207" cy="254" r="8" fill="#fff" stroke="#12968e" stroke-width="3"/>
+<circle cx="234" cy="226" r="8" fill="#fff" stroke="#12968e" stroke-width="3"/>
+<circle cx="210" cy="232" r="8" fill="#fff" stroke="#12968e" stroke-width="3"/>
+<circle cx="261" cy="238" r="8" fill="#fff" stroke="#12968e" stroke-width="3"/>
+<circle cx="219" cy="273" r="8" fill="#fff" stroke="#12968e" stroke-width="3"/>
+<path d="M396,268L528,187L673,263L536,349Z" stroke="#2368ac" stroke-width="3" fill="#2368ac" fill-opacity="0.12"/>
+<path d="M536,349L673,263L673,94L536,180Z" stroke="#12968e" stroke-width="3" fill="#12968e" fill-opacity="0.11"/>
+<circle cx="476" cy="263" r="8" fill="#2368ac" stroke="#2368ac" stroke-width="3"/>
+<circle cx="498" cy="275" r="8" fill="#2368ac" stroke="#2368ac" stroke-width="3"/>
+<circle cx="459" cy="271" r="8" fill="#2368ac" stroke="#2368ac" stroke-width="3"/>
+<circle cx="486" cy="243" r="8" fill="#2368ac" stroke="#2368ac" stroke-width="3"/>
+<circle cx="462" cy="249" r="8" fill="#2368ac" stroke="#2368ac" stroke-width="3"/>
+<circle cx="513" cy="255" r="8" fill="#2368ac" stroke="#2368ac" stroke-width="3"/>
+<circle cx="471" cy="290" r="8" fill="#2368ac" stroke="#2368ac" stroke-width="3"/>
+<circle cx="606" cy="202" r="8" fill="#fff" stroke="#12968e" stroke-width="3"/>
+<circle cx="628" cy="214" r="8" fill="#fff" stroke="#12968e" stroke-width="3"/>
+<circle cx="589" cy="210" r="8" fill="#fff" stroke="#12968e" stroke-width="3"/>
+<circle cx="616" cy="182" r="8" fill="#fff" stroke="#12968e" stroke-width="3"/>
+<circle cx="592" cy="188" r="8" fill="#fff" stroke="#12968e" stroke-width="3"/>
+<circle cx="643" cy="194" r="8" fill="#fff" stroke="#12968e" stroke-width="3"/>
+<circle cx="601" cy="229" r="8" fill="#fff" stroke="#12968e" stroke-width="3"/>
+<path d="M509,331l0,-26 27,16" stroke="#163e65" stroke-width="4" fill="none"/>
+<text x="182" y="429" fill="#163e65" text-anchor="middle" font-size="28" font-weight="500">Equivalent</text>
+<text x="539" y="429" fill="#163e65" text-anchor="middle" font-size="28" font-weight="500">Orthogonal</text>
+</g></svg>

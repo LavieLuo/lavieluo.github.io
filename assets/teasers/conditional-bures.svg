@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="480" viewBox="0 0 720 480" role="img" aria-labelledby="title desc">
+<title id="title">Conditional covariance in kernel space</title>
+<desc id="desc">Source and target ellipses summarize conditional variation in kernel space. The central comparison measures the Bures distance. Conceptual illustration.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fcfeff"/><stop offset="1" stop-color="#edf4fa"/></linearGradient><linearGradient id="surf" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#c7dbf4"/><stop offset="1" stop-color="#c7ece8"/></linearGradient></defs>
+<rect width="720" height="480" fill="url(#bg)"/>
+<g font-family="Arial, Helvetica, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="145" y="56" fill="#163e65" text-anchor="middle" font-size="31" font-weight="600">Source</text>
+<text x="575" y="56" fill="#163e65" text-anchor="middle" font-size="31" font-weight="600">Target</text>
+<ellipse cx="144" cy="166" rx="101" ry="48" transform="rotate(-24 144 166)" fill="#2368ac" fill-opacity="0.14" stroke="#2368ac" stroke-width="3.8" stroke-dasharray="none"/>
+<g transform="rotate(-24 144 166)">
+<circle cx="81" cy="162" r="8" fill="#2368ac" stroke="#2368ac" stroke-width="3"/>
+<circle cx="104" cy="144" r="8" fill="#2368ac" stroke="#2368ac" stroke-width="3"/>
+<circle cx="109" cy="181" r="8" fill="#2368ac" stroke="#2368ac" stroke-width="3"/>
+<circle cx="130" cy="163" r="8" fill="#2368ac" stroke="#2368ac" stroke-width="3"/>
+<circle cx="156" cy="184" r="8" fill="#2368ac" stroke="#2368ac" stroke-width="3"/>
+<circle cx="160" cy="146" r="8" fill="#2368ac" stroke="#2368ac" stroke-width="3"/>
+<circle cx="181" cy="167" r="8" fill="#2368ac" stroke="#2368ac" stroke-width="3"/>
+<circle cx="202" cy="177" r="8" fill="#2368ac" stroke="#2368ac" stroke-width="3"/>
+<circle cx="211" cy="152" r="8" fill="#2368ac" stroke="#2368ac" stroke-width="3"/>
+</g>
+<ellipse cx="144" cy="329" rx="101" ry="48" transform="rotate(20 144 329)" fill="#12968e" fill-opacity="0.14" stroke="#12968e" stroke-width="3.8" stroke-dasharray="none"/>
+<g transform="rotate(20 144 329)">
+<circle cx="81" cy="325" r="8" fill="#12968e" stroke="#12968e" stroke-width="3"/>
+<circle cx="104" cy="307" r="8" fill="#12968e" stroke="#12968e" stroke-width="3"/>
+<circle cx="109" cy="344" r="8" fill="#12968e" stroke="#12968e" stroke-width="3"/>
+<circle cx="130" cy="326" r="8" fill="#12968e" stroke="#12968e" stroke-width="3"/>
+<circle cx="156" cy="347" r="8" fill="#12968e" stroke="#12968e" stroke-width="3"/>
+<circle cx="160" cy="309" r="8" fill="#12968e" stroke="#12968e" stroke-width="3"/>
+<circle cx="181" cy="330" r="8" fill="#12968e" stroke="#12968e" stroke-width="3"/>
+<circle cx="202" cy="340" r="8" fill="#12968e" stroke="#12968e" stroke-width="3"/>
+<circle cx="211" cy="315" r="8" fill="#12968e" stroke="#12968e" stroke-width="3"/>
+</g>
+<ellipse cx="577" cy="166" rx="101" ry="48" transform="rotate(12 577 166)" fill="#2368ac" fill-opacity="0.14" stroke="#2368ac" stroke-width="3.8" stroke-dasharray="12 9"/>
+<g transform="rotate(12 577 166)">
+<circle cx="514" cy="162" r="8" fill="#fff" stroke="#2368ac" stroke-width="3"/>
+<circle cx="537" cy="144" r="8" fill="#fff" stroke="#2368ac" stroke-width="3"/>
+<circle cx="542" cy="181" r="8" fill="#fff" stroke="#2368ac" stroke-width="3"/>
+<circle cx="563" cy="163" r="8" fill="#fff" stroke="#2368ac" stroke-width="3"/>
+<circle cx="589" cy="184" r="8" fill="#fff" stroke="#2368ac" stroke-width="3"/>
+<circle cx="593" cy="146" r="8" fill="#fff" stroke="#2368ac" stroke-width="3"/>
+<circle cx="614" cy="167" r="8" fill="#fff" stroke="#2368ac" stroke-width="3"/>
+<circle cx="635" cy="177" r="8" fill="#fff" stroke="#2368ac" stroke-width="3"/>
+<circle cx="644" cy="152" r="8" fill="#fff" stroke="#2368ac" stroke-width="3"/>
+</g>
+<ellipse cx="577" cy="329" rx="101" ry="48" transform="rotate(-26 577 329)" fill="#12968e" fill-opacity="0.14" stroke="#12968e" stroke-width="3.8" stroke-dasharray="12 9"/>
+<g transform="rotate(-26 577 329)">
+<circle cx="514" cy="325" r="8" fill="#fff" stroke="#12968e" stroke-width="3"/>
+<circle cx="537" cy="307" r="8" fill="#fff" stroke="#12968e" stroke-width="3"/>
+<circle cx="542" cy="344" r="8" fill="#fff" stroke="#12968e" stroke-width="3"/>
+<circle cx="563" cy="326" r="8" fill="#fff" stroke="#12968e" stroke-width="3"/>
+<circle cx="589" cy="347" r="8" fill="#fff" stroke="#12968e" stroke-width="3"/>
+<circle cx="593" cy="309" r="8" fill="#fff" stroke="#12968e" stroke-width="3"/>
+<circle cx="614" cy="330" r="8" fill="#fff" stroke="#12968e" stroke-width="3"/>
+<circle cx="635" cy="340" r="8" fill="#fff" stroke="#12968e" stroke-width="3"/>
+<circle cx="644" cy="315" r="8" fill="#fff" stroke="#12968e" stroke-width="3"/>
+</g>
+<path d="M232 248L287 248" stroke="#7894ae" stroke-width="5" fill="none"/>
+<path d="M272 236l16 12 -16 12" stroke="#7894ae" stroke-width="5" fill="none"/>
+<path d="M490 248L434 248" stroke="#7894ae" stroke-width="5" fill="none"/>
+<path d="M449 236l-16 12 16 12" stroke="#7894ae" stroke-width="5" fill="none"/>
+<rect x="295" y="202" width="130" height="92" rx="15" fill="#fff" stroke="#c1d6e7" stroke-width="3"/>
+<text x="360" y="259" fill="#163e65" text-anchor="middle" font-size="36" font-weight="600">CKB</text>
+<text x="360" y="449" fill="#163e65" text-anchor="middle" font-size="28" font-weight="500">Conditional covariance</text>
+</g></svg>
