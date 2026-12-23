@@ -74,7 +74,7 @@ nav a { color: #354e69; padding: 6px 0; }
 }
 
 /* Portrait and single-line contact details */
-.profile { text-align: left; }
+.profile { text-align: left; position: relative; isolation: isolate; }
 .person { font-size: 28px; letter-spacing: -.6px; text-align: center; }
 .person a { color: var(--blue); }
 .person a:hover { text-decoration: none; }
@@ -87,8 +87,66 @@ nav a { color: #354e69; padding: 6px 0; }
 .profile .role { color: var(--ink); font-size: 13.4px; }
 .contact, .profiles { border-top: 1px solid var(--fine); padding-top: 13px; margin-top: 14px; }
 .contact a { color: var(--copy); }
-@media (min-width: 981px) and (min-height: 835px) {
-  .profile { position: sticky; top: 22px; }
+/* Campus reflection behind the profile links. */
+.profile::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+  right: -42px;
+  bottom: -101px;
+  width: calc(100% + max(3.5vw, (100vw - 1170px) / 2) + 42px);
+  height: 248px;
+  background: #528eb4 url("reflection.jpg") center / cover no-repeat;
+  background-blend-mode: luminosity;
+  opacity: .50;
+  --fade: linear-gradient(transparent 2%, rgb(0 0 0 / .20) 32%, rgb(0 0 0 / .32) 52%, black 73%, rgb(0 0 0 / .53) 87%, transparent);
+  --edge: linear-gradient(to left, transparent, black 26%);
+  -webkit-mask-image: var(--fade), var(--edge);
+  -webkit-mask-composite: source-in;
+  mask-image: var(--fade), var(--edge);
+  mask-composite: intersect;
+}
+.profiles a { color: var(--blue); text-shadow: 0 0 3px white; }
+@media (min-width: 981px) and (min-height: 955px) {
+  .profile { position: sticky; top: 20px; }
+}
+@media (min-width: 981px) and (max-width: 1110px) {
+  .profile::before { right: -25px; width: calc(100% + 3.5vw + 25px); height: 208px; bottom: -94px; }
+}
+@media (min-width: 1650px) {
+  .profile::before {
+    width: 575px;
+    height: 273px;
+    --fade: linear-gradient(transparent 2%, rgb(0 0 0 / .20) 32%, rgb(0 0 0 / .38) 52%, black 73%, rgb(0 0 0 / .53) 87%, transparent);
+    --edge: linear-gradient(to left, transparent, black 24%, black 76%, transparent);
+  }
+}
+@media (max-width: 980px) {
+  .profile::before {
+    right: 0;
+    width: 100%;
+    height: 152px;
+    bottom: -13px;
+    --fade: linear-gradient(transparent, rgb(0 0 0 / .38) 60%, rgb(0 0 0 / .44) 77%, transparent);
+    --edge: linear-gradient(90deg, transparent 19%, black 57%, black 90%, transparent);
+  }
+}
+@media (max-width: 535px) {
+  .profile { padding-bottom: 60px; }
+  .profile::before {
+    right: calc(50% - 50vw);
+    width: 100vw;
+    height: 176px;
+    bottom: -15px;
+    --fade: linear-gradient(transparent 1%, rgb(0 0 0 / .27) 34%, rgb(0 0 0 / .36) 52%, black 73%, transparent 99%);
+    --edge: linear-gradient(black, black);
+  }
+}
+@media print, (forced-colors: active) {
+  .profile::before { display: none; }
+  .profile { padding-bottom: 0; }
+  .profiles a { text-shadow: none; }
 }
 
 /* Major sections have a rule, icon and heading. */
